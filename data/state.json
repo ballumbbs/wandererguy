@@ -1,12 +1,6 @@
 {
   "published": [
     {
-      "slug": "udaipur",
-      "published": "2026-10-21",
-      "last_featured": "2026-10-21",
-      "seq": 11
-    },
-    {
       "slug": "kolkata",
       "published": "2026-10-21",
       "last_featured": "2026-10-21",
@@ -503,6 +497,12 @@
       "published": "2026-10-21",
       "last_featured": "2026-11-28",
       "seq": 94
+    },
+    {
+      "slug": "udaipur",
+      "published": "2026-10-21",
+      "last_featured": "2026-11-29",
+      "seq": 95
     }
   ]
 }

@@ -31,7 +31,11 @@
   "getting_there": "Fly to Maharana Pratap Airport or take a train from Delhi, Jaipur or Ahmedabad.",
   "tip": "Book a lake-view room — it is what makes Udaipur special.",
   "wiki": "Lake Pichola",
-  "intro": "If Udaipur has been on your list, consider this your sign. Lakes, palaces and rooftop sunsets, all within reach of a short holiday.",
+  "title": "Udaipur Travel Guide: Best Time, Things to Do & Where to Stay",
+  "description": "Lakes, palaces and rooftop sunsets. Plan your Udaipur trip: best time to visit, top sights, food, and hotel and flight deals.",
+  "published": "2026-10-21",
+  "updated": "2026-11-29",
+  "intro": "Looking for your next escape? Udaipur delivers: lakes, palaces and rooftop sunsets. Here is everything you need to plan a trip.",
   "sections": [
     {
       "heading": "Why visit Udaipur",
@@ -97,9 +101,5 @@
       "a": "Popular choices: Lal Ghat for lake-view guesthouses; Hanuman Ghat for sunset views; Fateh Sagar area for calm stays."
     }
   ],
-  "source": "template",
-  "title": "Udaipur Travel Guide: Best Time, Things to Do & Where to Stay",
-  "description": "Lakes, palaces and rooftop sunsets. Plan your Udaipur trip: best time to visit, top sights, food, and hotel and flight deals.",
-  "published": "2026-10-21",
-  "updated": "2026-10-21"
+  "source": "template"
 }
