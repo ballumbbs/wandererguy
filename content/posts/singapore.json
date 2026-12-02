@@ -31,6 +31,10 @@
   "getting_there": "Direct flights from most major Indian cities to Changi Airport.",
   "tip": "Eat at hawker centres — great food at a fraction of restaurant prices.",
   "wiki": "Gardens by the Bay",
+  "title": "Singapore Travel Guide: Best Time, Things to Do & Where to Stay",
+  "description": "Gardens, hawker food and a skyline by the bay. Plan your Singapore trip: best time to visit, top sights, food, and hotel and flight deals.",
+  "published": "2026-10-21",
+  "updated": "2026-12-03",
   "intro": "Looking for your next escape? Singapore delivers: gardens, hawker food and a skyline by the bay. Here is everything you need to plan a trip.",
   "sections": [
     {
@@ -97,9 +101,5 @@
       "a": "Popular choices: Marina Bay for views; Chinatown for value; Orchard for shopping."
     }
   ],
-  "source": "template",
-  "title": "Singapore Travel Guide: Best Time, Things to Do & Where to Stay",
-  "description": "Gardens, hawker food and a skyline by the bay. Plan your Singapore trip: best time to visit, top sights, food, and hotel and flight deals.",
-  "published": "2026-10-21",
-  "updated": "2026-10-21"
+  "source": "template"
 }
