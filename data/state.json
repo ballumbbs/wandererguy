@@ -1,12 +1,6 @@
 {
   "published": [
     {
-      "slug": "hanoi",
-      "published": "2026-10-21",
-      "last_featured": "2026-10-21",
-      "seq": 15
-    },
-    {
       "slug": "hyderabad",
       "published": "2026-10-21",
       "last_featured": "2026-10-21",
@@ -503,6 +497,12 @@
       "published": "2026-10-21",
       "last_featured": "2026-12-03",
       "seq": 98
+    },
+    {
+      "slug": "hanoi",
+      "published": "2026-10-21",
+      "last_featured": "2026-12-04",
+      "seq": 99
     }
   ]
 }

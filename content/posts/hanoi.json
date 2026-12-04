@@ -31,7 +31,11 @@
   "getting_there": "Fly into Noi Bai International Airport; direct flights operate from India.",
   "tip": "Pick a Lan Ha Bay cruise for fewer boats than central Ha Long.",
   "wiki": "Ha Long Bay",
-  "intro": "Hanoi & Ha Long Bay is one of those places that stays with you long after the trip ends. Old Quarter streets and limestone bays — and it is easier to plan than you might think.",
+  "title": "Hanoi & Ha Long Bay Travel Guide: Best Time, Things to Do & Where to Stay",
+  "description": "Old Quarter streets and limestone bays. Plan your Hanoi & Ha Long Bay trip: best time to visit, top sights, food, and hotel and flight deals.",
+  "published": "2026-10-21",
+  "updated": "2026-12-04",
+  "intro": "Old Quarter streets and limestone bays. That is Hanoi & Ha Long Bay in one line — but there is a lot more to it. This guide covers when to go, where to stay and what not to miss.",
   "sections": [
     {
       "heading": "Why visit Hanoi & Ha Long Bay",
@@ -97,9 +101,5 @@
       "a": "Popular choices: Old Quarter for atmosphere; Hoan Kiem Lake area; A cruise boat for one night."
     }
   ],
-  "source": "template",
-  "title": "Hanoi & Ha Long Bay Travel Guide: Best Time, Things to Do & Where to Stay",
-  "description": "Old Quarter streets and limestone bays. Plan your Hanoi & Ha Long Bay trip: best time to visit, top sights, food, and hotel and flight deals.",
-  "published": "2026-10-21",
-  "updated": "2026-10-21"
+  "source": "template"
 }
