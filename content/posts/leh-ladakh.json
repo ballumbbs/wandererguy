@@ -31,7 +31,11 @@
   "getting_there": "Fly into Leh, or drive via the Manali–Leh or Srinagar–Leh highways in summer.",
   "tip": "Spend your first 48 hours in Leh resting to acclimatise to the altitude.",
   "wiki": "Pangong Tso",
-  "intro": "High passes, blue lakes and Buddhist monasteries. That is Leh-Ladakh in one line — but there is a lot more to it. This guide covers when to go, where to stay and what not to miss.",
+  "title": "Leh-Ladakh Travel Guide: Best Time, Things to Do & Where to Stay",
+  "description": "High passes, blue lakes and Buddhist monasteries. Plan your Leh-Ladakh trip: best time to visit, top sights, food, and hotel and flight deals.",
+  "published": "2026-10-21",
+  "updated": "2026-12-06",
+  "intro": "Leh-Ladakh is one of those places that stays with you long after the trip ends. High passes, blue lakes and Buddhist monasteries — and it is easier to plan than you might think.",
   "sections": [
     {
       "heading": "Why visit Leh-Ladakh",
@@ -97,9 +101,5 @@
       "a": "Popular choices: Leh town near the Main Bazaar; Changspa for quieter guesthouses; Camps at Pangong and Nubra."
     }
   ],
-  "source": "template",
-  "title": "Leh-Ladakh Travel Guide: Best Time, Things to Do & Where to Stay",
-  "description": "High passes, blue lakes and Buddhist monasteries. Plan your Leh-Ladakh trip: best time to visit, top sights, food, and hotel and flight deals.",
-  "published": "2026-10-21",
-  "updated": "2026-10-21"
+  "source": "template"
 }
