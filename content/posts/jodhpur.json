@@ -30,7 +30,11 @@
   ],
   "getting_there": "Jodhpur has an airport and good rail links with Delhi and Jaipur.",
   "tip": "Book a rooftop room in the old city — the fort view at night is unforgettable.",
-  "intro": "Looking for your next escape? Jodhpur delivers: the Blue City beneath Mehrangarh Fort. Here is everything you need to plan a trip.",
+  "title": "Jodhpur Travel Guide: Best Time, Things to Do & Where to Stay",
+  "description": "The Blue City beneath Mehrangarh Fort. Plan your Jodhpur trip: best time to visit, top sights, food, and hotel and flight deals.",
+  "published": "2026-10-21",
+  "updated": "2026-12-07",
+  "intro": "The Blue City beneath Mehrangarh Fort. That is Jodhpur in one line — but there is a lot more to it. This guide covers when to go, where to stay and what not to miss.",
   "sections": [
     {
       "heading": "Why visit Jodhpur",
@@ -95,9 +99,5 @@
       "a": "Popular choices: Old City for fort views; Ratanada for larger hotels."
     }
   ],
-  "source": "template",
-  "title": "Jodhpur Travel Guide: Best Time, Things to Do & Where to Stay",
-  "description": "The Blue City beneath Mehrangarh Fort. Plan your Jodhpur trip: best time to visit, top sights, food, and hotel and flight deals.",
-  "published": "2026-10-21",
-  "updated": "2026-10-21"
+  "source": "template"
 }
