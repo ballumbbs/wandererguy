@@ -31,7 +31,11 @@
   "getting_there": "Short flights from Delhi and other Indian cities.",
   "tip": "Add Pokhara for lakes and easy Annapurna views.",
   "wiki": "Boudhanath",
-  "intro": "Ancient squares and the gateway to the Himalaya. That is Kathmandu in one line — but there is a lot more to it. This guide covers when to go, where to stay and what not to miss.",
+  "title": "Kathmandu Travel Guide: Best Time, Things to Do & Where to Stay",
+  "description": "Ancient squares and the gateway to the Himalaya. Plan your Kathmandu trip: best time to visit, top sights, food, and hotel and flight deals.",
+  "published": "2026-10-21",
+  "updated": "2026-12-08",
+  "intro": "Kathmandu is one of those places that stays with you long after the trip ends. Ancient squares and the gateway to the Himalaya — and it is easier to plan than you might think.",
   "sections": [
     {
       "heading": "Why visit Kathmandu",
@@ -97,9 +101,5 @@
       "a": "Popular choices: Thamel for travellers; Boudha for calm; Patan for heritage."
     }
   ],
-  "source": "template",
-  "title": "Kathmandu Travel Guide: Best Time, Things to Do & Where to Stay",
-  "description": "Ancient squares and the gateway to the Himalaya. Plan your Kathmandu trip: best time to visit, top sights, food, and hotel and flight deals.",
-  "published": "2026-10-21",
-  "updated": "2026-10-21"
+  "source": "template"
 }

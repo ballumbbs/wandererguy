@@ -1,12 +1,6 @@
 {
   "published": [
     {
-      "slug": "kathmandu",
-      "published": "2026-10-21",
-      "last_featured": "2026-10-21",
-      "seq": 19
-    },
-    {
       "slug": "maldives",
       "published": "2026-10-21",
       "last_featured": "2026-10-21",
@@ -503,6 +497,12 @@
       "published": "2026-10-21",
       "last_featured": "2026-12-07",
       "seq": 102
+    },
+    {
+      "slug": "kathmandu",
+      "published": "2026-10-21",
+      "last_featured": "2026-12-08",
+      "seq": 103
     }
   ]
 }
