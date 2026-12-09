@@ -31,7 +31,11 @@
   "getting_there": "Direct flights from several Indian cities to Malé, then speedboat or seaplane.",
   "tip": "Local islands are a budget-friendly alternative to resorts.",
   "wiki": "Maafushi",
-  "intro": "Looking for your next escape? Maldives delivers: overwater villas and house reefs. Here is everything you need to plan a trip.",
+  "title": "Maldives Travel Guide: Best Time, Things to Do & Where to Stay",
+  "description": "Overwater villas and house reefs. Plan your Maldives trip: best time to visit, top sights, food, and hotel and flight deals.",
+  "published": "2026-10-21",
+  "updated": "2026-12-09",
+  "intro": "Overwater villas and house reefs. That is Maldives in one line — but there is a lot more to it. This guide covers when to go, where to stay and what not to miss.",
   "sections": [
     {
       "heading": "Why visit Maldives",
@@ -96,9 +100,5 @@
       "a": "Popular choices: Resort islands for luxury; Maafushi / Thulusdhoo for budget local islands."
     }
   ],
-  "source": "template",
-  "title": "Maldives Travel Guide: Best Time, Things to Do & Where to Stay",
-  "description": "Overwater villas and house reefs. Plan your Maldives trip: best time to visit, top sights, food, and hotel and flight deals.",
-  "published": "2026-10-21",
-  "updated": "2026-10-21"
+  "source": "template"
 }
