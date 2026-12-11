@@ -1,12 +1,6 @@
 {
   "published": [
     {
-      "slug": "pushkar",
-      "published": "2026-10-21",
-      "last_featured": "2026-10-21",
-      "seq": 22
-    },
-    {
       "slug": "alleppey",
       "published": "2026-10-21",
       "last_featured": "2026-10-21",
@@ -503,6 +497,12 @@
       "published": "2026-10-21",
       "last_featured": "2026-12-10",
       "seq": 105
+    },
+    {
+      "slug": "pushkar",
+      "published": "2026-10-21",
+      "last_featured": "2026-12-11",
+      "seq": 106
     }
   ]
 }

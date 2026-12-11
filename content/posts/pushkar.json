@@ -30,7 +30,11 @@
   ],
   "getting_there": "About 15 km from Ajmer railway station; Jaipur airport is about 3 hours away.",
   "tip": "Pushkar is a holy town — alcohol and meat are not served.",
-  "intro": "Looking for your next escape? Pushkar delivers: a holy lake town on the edge of the desert. Here is everything you need to plan a trip.",
+  "title": "Pushkar Travel Guide: Best Time, Things to Do & Where to Stay",
+  "description": "A holy lake town on the edge of the desert. Plan your Pushkar trip: best time to visit, top sights, food, and hotel and flight deals.",
+  "published": "2026-10-21",
+  "updated": "2026-12-11",
+  "intro": "Pushkar is one of those places that stays with you long after the trip ends. A holy lake town on the edge of the desert — and it is easier to plan than you might think.",
   "sections": [
     {
       "heading": "Why visit Pushkar",
@@ -95,9 +99,5 @@
       "a": "Popular choices: Around the lake for atmosphere; Outskirts for quiet resorts."
     }
   ],
-  "source": "template",
-  "title": "Pushkar Travel Guide: Best Time, Things to Do & Where to Stay",
-  "description": "A holy lake town on the edge of the desert. Plan your Pushkar trip: best time to visit, top sights, food, and hotel and flight deals.",
-  "published": "2026-10-21",
-  "updated": "2026-10-21"
+  "source": "template"
 }
