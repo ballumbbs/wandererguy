@@ -1,12 +1,6 @@
 {
   "published": [
     {
-      "slug": "alleppey",
-      "published": "2026-10-21",
-      "last_featured": "2026-10-21",
-      "seq": 23
-    },
-    {
       "slug": "pokhara",
       "published": "2026-10-21",
       "last_featured": "2026-10-21",
@@ -503,6 +497,12 @@
       "published": "2026-10-21",
       "last_featured": "2026-12-11",
       "seq": 106
+    },
+    {
+      "slug": "alleppey",
+      "published": "2026-10-21",
+      "last_featured": "2026-12-12",
+      "seq": 107
     }
   ]
 }
