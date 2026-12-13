@@ -30,7 +30,11 @@
   ],
   "getting_there": "Short flight or a scenic road trip from Kathmandu.",
   "tip": "Pokhara is the starting point for the Annapurna and Poon Hill treks.",
-  "intro": "If Pokhara has been on your list, consider this your sign. Lakeside calm under the Annapurnas, all within reach of a short holiday.",
+  "title": "Pokhara Travel Guide: Best Time, Things to Do & Where to Stay",
+  "description": "Lakeside calm under the Annapurnas. Plan your Pokhara trip: best time to visit, top sights, food, and hotel and flight deals.",
+  "published": "2026-10-21",
+  "updated": "2026-12-13",
+  "intro": "Looking for your next escape? Pokhara delivers: lakeside calm under the Annapurnas. Here is everything you need to plan a trip.",
   "sections": [
     {
       "heading": "Why visit Pokhara",
@@ -95,9 +99,5 @@
       "a": "Popular choices: Lakeside for cafés and views; Sarangkot for sunrise."
     }
   ],
-  "source": "template",
-  "title": "Pokhara Travel Guide: Best Time, Things to Do & Where to Stay",
-  "description": "Lakeside calm under the Annapurnas. Plan your Pokhara trip: best time to visit, top sights, food, and hotel and flight deals.",
-  "published": "2026-10-21",
-  "updated": "2026-10-21"
+  "source": "template"
 }
