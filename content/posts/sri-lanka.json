@@ -31,7 +31,11 @@
   "getting_there": "Short direct flights from Chennai, Delhi, Mumbai and other cities to Colombo.",
   "tip": "Reserve the Kandy–Ella train seats early, or try the unreserved carriage for the view.",
   "wiki": "Sigiriya",
-  "intro": "If Sri Lanka has been on your list, consider this your sign. Tea hills, ancient cities and southern beaches, all within reach of a short holiday.",
+  "title": "Sri Lanka Travel Guide: Best Time, Things to Do & Where to Stay",
+  "description": "Tea hills, ancient cities and southern beaches. Plan your Sri Lanka trip: best time to visit, top sights, food, and hotel and flight deals.",
+  "published": "2026-10-21",
+  "updated": "2026-12-14",
+  "intro": "Looking for your next escape? Sri Lanka delivers: tea hills, ancient cities and southern beaches. Here is everything you need to plan a trip.",
   "sections": [
     {
       "heading": "Why visit Sri Lanka",
@@ -97,9 +101,5 @@
       "a": "Popular choices: Galle / Mirissa for beaches; Ella for hills; Kandy for culture."
     }
   ],
-  "source": "template",
-  "title": "Sri Lanka Travel Guide: Best Time, Things to Do & Where to Stay",
-  "description": "Tea hills, ancient cities and southern beaches. Plan your Sri Lanka trip: best time to visit, top sights, food, and hotel and flight deals.",
-  "published": "2026-10-21",
-  "updated": "2026-10-21"
+  "source": "template"
 }

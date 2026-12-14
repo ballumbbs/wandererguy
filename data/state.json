@@ -1,12 +1,6 @@
 {
   "published": [
     {
-      "slug": "sri-lanka",
-      "published": "2026-10-21",
-      "last_featured": "2026-10-21",
-      "seq": 25
-    },
-    {
       "slug": "ranthambore",
       "published": "2026-10-21",
       "last_featured": "2026-10-21",
@@ -503,6 +497,12 @@
       "published": "2026-10-21",
       "last_featured": "2026-12-13",
       "seq": 108
+    },
+    {
+      "slug": "sri-lanka",
+      "published": "2026-10-21",
+      "last_featured": "2026-12-14",
+      "seq": 109
     }
   ]
 }
