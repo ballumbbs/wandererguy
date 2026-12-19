@@ -30,7 +30,11 @@
   ],
   "getting_there": "Fly to Krabi directly or via Bangkok.",
   "tip": "Railay is reachable only by long-tail boat — pack light.",
-  "intro": "Krabi is one of those places that stays with you long after the trip ends. Limestone cliffs and emerald water — and it is easier to plan than you might think.",
+  "title": "Krabi Travel Guide: Best Time, Things to Do & Where to Stay",
+  "description": "Limestone cliffs and emerald water. Plan your Krabi trip: best time to visit, top sights, food, and hotel and flight deals.",
+  "published": "2026-10-21",
+  "updated": "2026-12-19",
+  "intro": "If Krabi has been on your list, consider this your sign. Limestone cliffs and emerald water, all within reach of a short holiday.",
   "sections": [
     {
       "heading": "Why visit Krabi",
@@ -95,9 +99,5 @@
       "a": "Popular choices: Ao Nang for convenience; Railay for cliffs and beaches."
     }
   ],
-  "source": "template",
-  "title": "Krabi Travel Guide: Best Time, Things to Do & Where to Stay",
-  "description": "Limestone cliffs and emerald water. Plan your Krabi trip: best time to visit, top sights, food, and hotel and flight deals.",
-  "published": "2026-10-21",
-  "updated": "2026-10-21"
+  "source": "template"
 }
