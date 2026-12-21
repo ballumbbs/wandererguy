@@ -31,7 +31,11 @@
   "getting_there": "Fly to Bagdogra or take a train to New Jalpaiguri, then about 3 hours by road.",
   "tip": "Leave for Tiger Hill around 4 AM — the road gets jammed close to sunrise.",
   "wiki": "Darjeeling Himalayan Railway",
-  "intro": "Darjeeling is one of those places that stays with you long after the trip ends. Tea gardens, toy trains and Kanchenjunga views — and it is easier to plan than you might think.",
+  "title": "Darjeeling Travel Guide: Best Time, Things to Do & Where to Stay",
+  "description": "Tea gardens, toy trains and Kanchenjunga views. Plan your Darjeeling trip: best time to visit, top sights, food, and hotel and flight deals.",
+  "published": "2026-10-21",
+  "updated": "2026-12-21",
+  "intro": "Looking for your next escape? Darjeeling delivers: tea gardens, toy trains and Kanchenjunga views. Here is everything you need to plan a trip.",
   "sections": [
     {
       "heading": "Why visit Darjeeling",
@@ -97,9 +101,5 @@
       "a": "Popular choices: Near the Mall / Chowrasta for walkability; Tea-estate bungalows outside town; Ghoom for quiet."
     }
   ],
-  "source": "template",
-  "title": "Darjeeling Travel Guide: Best Time, Things to Do & Where to Stay",
-  "description": "Tea gardens, toy trains and Kanchenjunga views. Plan your Darjeeling trip: best time to visit, top sights, food, and hotel and flight deals.",
-  "published": "2026-10-21",
-  "updated": "2026-10-21"
+  "source": "template"
 }
