@@ -30,7 +30,11 @@
   ],
   "getting_there": "Fly or take a train to Bhuj; Dhordo is about 1.5 hours by road.",
   "tip": "A permit is needed for the White Rann — it's usually available at the Bhirandiyara checkpost.",
-  "intro": "The white salt desert under a full moon. That is Rann of Kutch in one line — but there is a lot more to it. This guide covers when to go, where to stay and what not to miss.",
+  "title": "Rann of Kutch Travel Guide: Best Time, Things to Do & Where to Stay",
+  "description": "The white salt desert under a full moon. Plan your Rann of Kutch trip: best time to visit, top sights, food, and hotel and flight deals.",
+  "published": "2026-10-21",
+  "updated": "2026-12-22",
+  "intro": "Looking for your next escape? Rann of Kutch delivers: the white salt desert under a full moon. Here is everything you need to plan a trip.",
   "sections": [
     {
       "heading": "Why visit Rann of Kutch",
@@ -95,9 +99,5 @@
       "a": "Popular choices: Dhordo tent city during Rann Utsav; Bhuj for heritage stays."
     }
   ],
-  "source": "template",
-  "title": "Rann of Kutch Travel Guide: Best Time, Things to Do & Where to Stay",
-  "description": "The white salt desert under a full moon. Plan your Rann of Kutch trip: best time to visit, top sights, food, and hotel and flight deals.",
-  "published": "2026-10-21",
-  "updated": "2026-10-21"
+  "source": "template"
 }
