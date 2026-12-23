@@ -31,7 +31,11 @@
   "getting_there": "Fly to Port Blair, then take a ferry to Havelock and Neil.",
   "tip": "Book inter-island ferries early in peak season — they sell out.",
   "wiki": "Radhanagar Beach",
-  "intro": "Turquoise water, coral reefs and white sand. That is Andaman Islands in one line — but there is a lot more to it. This guide covers when to go, where to stay and what not to miss.",
+  "title": "Andaman Islands Travel Guide: Best Time, Things to Do & Where to Stay",
+  "description": "Turquoise water, coral reefs and white sand. Plan your Andaman Islands trip: best time to visit, top sights, food, and hotel and flight deals.",
+  "published": "2026-10-21",
+  "updated": "2026-12-23",
+  "intro": "If Andaman Islands has been on your list, consider this your sign. Turquoise water, coral reefs and white sand, all within reach of a short holiday.",
   "sections": [
     {
       "heading": "Why visit Andaman Islands",
@@ -97,9 +101,5 @@
       "a": "Popular choices: Havelock for beaches and diving; Neil for slow island life; Port Blair for transit nights."
     }
   ],
-  "source": "template",
-  "title": "Andaman Islands Travel Guide: Best Time, Things to Do & Where to Stay",
-  "description": "Turquoise water, coral reefs and white sand. Plan your Andaman Islands trip: best time to visit, top sights, food, and hotel and flight deals.",
-  "published": "2026-10-21",
-  "updated": "2026-10-21"
+  "source": "template"
 }

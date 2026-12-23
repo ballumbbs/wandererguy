@@ -1,12 +1,6 @@
 {
   "published": [
     {
-      "slug": "andaman",
-      "published": "2026-10-21",
-      "last_featured": "2026-10-21",
-      "seq": 33
-    },
-    {
       "slug": "chiang-mai",
       "published": "2026-10-21",
       "last_featured": "2026-10-21",
@@ -503,6 +497,12 @@
       "published": "2026-10-21",
       "last_featured": "2026-12-22",
       "seq": 116
+    },
+    {
+      "slug": "andaman",
+      "published": "2026-10-21",
+      "last_featured": "2026-12-23",
+      "seq": 117
     }
   ]
 }
