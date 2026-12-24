@@ -1,12 +1,6 @@
 {
   "published": [
     {
-      "slug": "chiang-mai",
-      "published": "2026-10-21",
-      "last_featured": "2026-10-21",
-      "seq": 34
-    },
-    {
       "slug": "bhutan",
       "published": "2026-10-21",
       "last_featured": "2026-10-21",
@@ -503,6 +497,12 @@
       "published": "2026-10-21",
       "last_featured": "2026-12-23",
       "seq": 117
+    },
+    {
+      "slug": "chiang-mai",
+      "published": "2026-10-21",
+      "last_featured": "2026-12-24",
+      "seq": 118
     }
   ]
 }
