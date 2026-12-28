@@ -1,12 +1,6 @@
 {
   "published": [
     {
-      "slug": "aurangabad",
-      "published": "2026-10-21",
-      "last_featured": "2026-10-21",
-      "seq": 38
-    },
-    {
       "slug": "langkawi",
       "published": "2026-10-21",
       "last_featured": "2026-10-21",
@@ -503,6 +497,12 @@
       "published": "2026-10-21",
       "last_featured": "2026-12-27",
       "seq": 121
+    },
+    {
+      "slug": "aurangabad",
+      "published": "2026-10-21",
+      "last_featured": "2026-12-28",
+      "seq": 122
     }
   ]
 }
