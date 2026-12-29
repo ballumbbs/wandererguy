@@ -30,7 +30,11 @@
   ],
   "getting_there": "Fly via Kuala Lumpur or Penang.",
   "tip": "Langkawi is duty-free — good for chocolates and gear.",
-  "intro": "Looking for your next escape? Langkawi delivers: rainforest islands and a sky bridge. Here is everything you need to plan a trip.",
+  "title": "Langkawi Travel Guide: Best Time, Things to Do & Where to Stay",
+  "description": "Rainforest islands and a sky bridge. Plan your Langkawi trip: best time to visit, top sights, food, and hotel and flight deals.",
+  "published": "2026-10-21",
+  "updated": "2026-12-29",
+  "intro": "If Langkawi has been on your list, consider this your sign. Rainforest islands and a sky bridge, all within reach of a short holiday.",
   "sections": [
     {
       "heading": "Why visit Langkawi",
@@ -95,9 +99,5 @@
       "a": "Popular choices: Pantai Cenang for beaches; Kuah for town."
     }
   ],
-  "source": "template",
-  "title": "Langkawi Travel Guide: Best Time, Things to Do & Where to Stay",
-  "description": "Rainforest islands and a sky bridge. Plan your Langkawi trip: best time to visit, top sights, food, and hotel and flight deals.",
-  "published": "2026-10-21",
-  "updated": "2026-10-21"
+  "source": "template"
 }

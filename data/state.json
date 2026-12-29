@@ -1,12 +1,6 @@
 {
   "published": [
     {
-      "slug": "langkawi",
-      "published": "2026-10-21",
-      "last_featured": "2026-10-21",
-      "seq": 39
-    },
-    {
       "slug": "istanbul",
       "published": "2026-10-21",
       "last_featured": "2026-10-21",
@@ -503,6 +497,12 @@
       "published": "2026-10-21",
       "last_featured": "2026-12-28",
       "seq": 122
+    },
+    {
+      "slug": "langkawi",
+      "published": "2026-10-21",
+      "last_featured": "2026-12-29",
+      "seq": 123
     }
   ]
 }
