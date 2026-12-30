@@ -31,7 +31,11 @@
   "getting_there": "Direct flights from Delhi and Mumbai to Istanbul Airport.",
   "tip": "Get an Istanbulkart for trams, metro and ferries.",
   "wiki": "Hagia Sophia",
-  "intro": "Two continents, a thousand years of history. That is Istanbul in one line — but there is a lot more to it. This guide covers when to go, where to stay and what not to miss.",
+  "title": "Istanbul Travel Guide: Best Time, Things to Do & Where to Stay",
+  "description": "Two continents, a thousand years of history. Plan your Istanbul trip: best time to visit, top sights, food, and hotel and flight deals.",
+  "published": "2026-10-21",
+  "updated": "2026-12-30",
+  "intro": "Looking for your next escape? Istanbul delivers: two continents, a thousand years of history. Here is everything you need to plan a trip.",
   "sections": [
     {
       "heading": "Why visit Istanbul",
@@ -97,9 +101,5 @@
       "a": "Popular choices: Sultanahmet for sights; Karaköy / Galata for cafés; Kadıköy on the Asian side."
     }
   ],
-  "source": "template",
-  "title": "Istanbul Travel Guide: Best Time, Things to Do & Where to Stay",
-  "description": "Two continents, a thousand years of history. Plan your Istanbul trip: best time to visit, top sights, food, and hotel and flight deals.",
-  "published": "2026-10-21",
-  "updated": "2026-10-21"
+  "source": "template"
 }
