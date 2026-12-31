@@ -31,7 +31,11 @@
   "getting_there": "About 3 hours by road from Chennai airport.",
   "tip": "Rent a bicycle to explore White Town at an easy pace.",
   "wiki": "Promenade Beach",
-  "intro": "Pondicherry is one of those places that stays with you long after the trip ends. French Quarter streets on the Bay of Bengal — and it is easier to plan than you might think.",
+  "title": "Pondicherry Travel Guide: Best Time, Things to Do & Where to Stay",
+  "description": "French Quarter streets on the Bay of Bengal. Plan your Pondicherry trip: best time to visit, top sights, food, and hotel and flight deals.",
+  "published": "2026-10-21",
+  "updated": "2026-12-31",
+  "intro": "If Pondicherry has been on your list, consider this your sign. French Quarter streets on the Bay of Bengal, all within reach of a short holiday.",
   "sections": [
     {
       "heading": "Why visit Pondicherry",
@@ -97,9 +101,5 @@
       "a": "Popular choices: White Town for heritage stays; Auroville for eco-guesthouses; Serenity Beach for surf."
     }
   ],
-  "source": "template",
-  "title": "Pondicherry Travel Guide: Best Time, Things to Do & Where to Stay",
-  "description": "French Quarter streets on the Bay of Bengal. Plan your Pondicherry trip: best time to visit, top sights, food, and hotel and flight deals.",
-  "published": "2026-10-21",
-  "updated": "2026-10-21"
+  "source": "template"
 }

@@ -1,12 +1,6 @@
 {
   "published": [
     {
-      "slug": "pondicherry",
-      "published": "2026-10-21",
-      "last_featured": "2026-10-21",
-      "seq": 41
-    },
-    {
       "slug": "mysuru",
       "published": "2026-10-21",
       "last_featured": "2026-10-21",
@@ -503,6 +497,12 @@
       "published": "2026-10-21",
       "last_featured": "2026-12-30",
       "seq": 124
+    },
+    {
+      "slug": "pondicherry",
+      "published": "2026-10-21",
+      "last_featured": "2026-12-31",
+      "seq": 125
     }
   ]
 }
