@@ -29,7 +29,11 @@
   ],
   "getting_there": "About 3 hours from Bengaluru by train or road.",
   "tip": "The palace is illuminated on Sunday evenings and during Dasara.",
-  "intro": "Mysuru is one of those places that stays with you long after the trip ends. Palaces, silk and sandalwood — and it is easier to plan than you might think.",
+  "title": "Mysuru Travel Guide: Best Time, Things to Do & Where to Stay",
+  "description": "Palaces, silk and sandalwood. Plan your Mysuru trip: best time to visit, top sights, food, and hotel and flight deals.",
+  "published": "2026-10-21",
+  "updated": "2027-01-01",
+  "intro": "Palaces, silk and sandalwood. That is Mysuru in one line — but there is a lot more to it. This guide covers when to go, where to stay and what not to miss.",
   "sections": [
     {
       "heading": "Why visit Mysuru",
@@ -93,9 +97,5 @@
       "a": "Popular choices: Near the palace for walkability."
     }
   ],
-  "source": "template",
-  "title": "Mysuru Travel Guide: Best Time, Things to Do & Where to Stay",
-  "description": "Palaces, silk and sandalwood. Plan your Mysuru trip: best time to visit, top sights, food, and hotel and flight deals.",
-  "published": "2026-10-21",
-  "updated": "2026-10-21"
+  "source": "template"
 }
