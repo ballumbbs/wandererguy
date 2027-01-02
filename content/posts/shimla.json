@@ -31,7 +31,11 @@
   "getting_there": "Drive from Chandigarh (about 3.5 hours) or take the toy train from Kalka.",
   "tip": "Most of central Shimla is pedestrian-only — pack light.",
   "wiki": "The Ridge, Shimla",
-  "intro": "If Shimla has been on your list, consider this your sign. The colonial summer capital in the hills, all within reach of a short holiday.",
+  "title": "Shimla Travel Guide: Best Time, Things to Do & Where to Stay",
+  "description": "The colonial summer capital in the hills. Plan your Shimla trip: best time to visit, top sights, food, and hotel and flight deals.",
+  "published": "2026-10-21",
+  "updated": "2027-01-02",
+  "intro": "Shimla is one of those places that stays with you long after the trip ends. The colonial summer capital in the hills — and it is easier to plan than you might think.",
   "sections": [
     {
       "heading": "Why visit Shimla",
@@ -97,9 +101,5 @@
       "a": "Popular choices: Near the Mall for walkability; Chharabra / Mashobra for forest retreats; Kufri for snow views."
     }
   ],
-  "source": "template",
-  "title": "Shimla Travel Guide: Best Time, Things to Do & Where to Stay",
-  "description": "The colonial summer capital in the hills. Plan your Shimla trip: best time to visit, top sights, food, and hotel and flight deals.",
-  "published": "2026-10-21",
-  "updated": "2026-10-21"
+  "source": "template"
 }

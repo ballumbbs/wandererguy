@@ -1,12 +1,6 @@
 {
   "published": [
     {
-      "slug": "shimla",
-      "published": "2026-10-21",
-      "last_featured": "2026-10-21",
-      "seq": 43
-    },
-    {
       "slug": "ho-chi-minh",
       "published": "2026-10-21",
       "last_featured": "2026-10-21",
@@ -503,6 +497,12 @@
       "published": "2026-10-21",
       "last_featured": "2027-01-01",
       "seq": 126
+    },
+    {
+      "slug": "shimla",
+      "published": "2026-10-21",
+      "last_featured": "2027-01-02",
+      "seq": 127
     }
   ]
 }
